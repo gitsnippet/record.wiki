@@ -1,3 +1,5 @@
-变量赋值</br>
-x=`atq |awk '{print $1}'`</br>
-for p in $x; do at -d $p; done</br>
+变量赋值  
+
+x=`atq |awk '{print $1}'`  
+
+for p in $x; do at -d $p; done  
