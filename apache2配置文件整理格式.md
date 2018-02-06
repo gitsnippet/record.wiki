@@ -1,6 +1,11 @@
+    cp -r /etc/apache2  /tmp/apache2
 
+        do_something(){
+            sed -i '/^$/'d  $1 
+            sed -i '/^#/'d  $1 
+            sed -i '/\t#/'d $1
+        }
 
-    cp -r /etc/apache2  /tmp/apache2    
     function read_dir(){
     if [ -z $2  ]
     then 
@@ -14,9 +19,7 @@
         then
             read_dir  $1"/"$file   $num
         else
-            sed -i '/^$/'d  $1/$file  
-            sed -i '/^#/'d  $1/$file
-            sed -i '/\t#/'d   $1/$file 
+            do_something   $1"/"$file 
         fi
     done
     }
