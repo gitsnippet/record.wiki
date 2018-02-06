@@ -1,4 +1,4 @@
-<pre>
+[pre]
 cp -r /etc/apache2  /tmp/apache2
 function read_dir(){
     if [ -z $2  ]
@@ -21,4 +21,4 @@ function read_dir(){
 }
 
 read_dir  "/tmp/apache2"
-</pre>
+[/pre]
