@@ -1,4 +1,4 @@
-@code
+
 cp -r /etc/apache2  /tmp/apache2
 function read_dir(){
     if [ -z $2  ]
